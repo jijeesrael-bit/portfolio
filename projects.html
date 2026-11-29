@@ -2,12 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Jije Israel</title>
 </head>
 <body>
-    <p><a href="index.html">← Back to Home</a></p>
-    <h1>My Projects</h1>
-    <p>Details of every project I have built. The summary table comes next.</p>
+    <header>
+    <nav><a href="index.html">← Back to Home</a></nav>
+    </header>
+    <main>
+    <section id="projects">
+    <h2>My Projects</h2>
+    <p>Details of every project I have built. The summary table comes next to this:</p>
     <table border="1" cellpadding="8" cellspacing="0">
     <caption>Project Summary</caption>
     <thead>
@@ -22,14 +27,20 @@
         <tr>
             <td>Simple Calculator</td>
             <td>Python</td>
-            <td>2026</td>
+            <td><time datetime="2026">2026</time></td>
             <td><a href="#calculator">View Project</a></td>
         </tr>
         <tr>
             <td>Hospital Management System</td>
             <td>Python / C++</td>
-            <td>2026</td>
+           <td><time datetime="2026">2026</time></td>
             <td><a href="#hospital">View Project</a></td>
+        </tr>
+        <tr>
+            <td>Library Managment System</td>
+            <td>C++</td>
+            <td><time datetime="2026">2026</time></td>
+            <td><a herf="#library">View Project</a></td>
         </tr>
     </tbody>
     
@@ -40,5 +51,60 @@
         </tr>
     </tfoot>
 </table>
+        <article id="calculator">
+            <h3>Simple Calculator</h3>
+            <p>Pyton-based calculator application.</p>
+     
+            <h3>Watch the demo</h3>
+            <video controls poster="image/project-demo-poster.jpg" width="640" height="360">
+            <source src="media/project-demo.mp4" type="video/mp4">
+          <source src="media/project-demo.webm" type="video/webm">
+        <track src="media/project-demo.vtt" kind="captions" srclang="en" lable="English" default>
+                Your browser does not support the video tag.
+            </video>
+            <details>
+    <summary>How I built it</summary>
+    <ol>
+        <li>Wrote down the four operations the program must support.</li>
+        <li>Read two numbers and an operator from the user.</li>
+        <li>Used if/elif to pick the operation.</li>
+        <li>Handled division by zero with an error message.</li>
+    </ol>
+</details>
+        </article>
+               <article id="hospital">
+            <h3>Hospital management system</h3>
+            <p>Managment system built withPyton and c++.</p>
+       <details>
+    <summary>How I built it</summary>
+    <ol>
+        <li>Wrote down the four operations the program must support.</li>
+        <li>Read two numbers and an operator from the user.</li>
+        <li>Used if/elif to pick the operation.</li>
+        <li>Handled division by zero with an error message.</li>
+    </ol>
+</details>
+        </article>
+               <article id="library">
+            <h3>Library management system</h3>
+            <p>Console-based library catalog and managment system.</p>
+      <details>
+    <summary>How I built it</summary>
+    <ol>
+        <li>Wrote down the four operations the program must support.</li>
+        <li>Read two numbers and an operator from the user.</li>
+        <li>Used if/elif to pick the operation.</li>
+        <li>Handled division by zero with an error message.</li>
+    </ol>
+</details>
+        </article> 
+    </section>
+    </main>
+    <footer>
+        <p>Useful reference: <a href="https://www.w3.org" target="_blank">W3C — HTML standards</a></p>
+    <p><a href="index.html#contact">Contact me</a></p>
+        <p>&copy; Jije Israel. All rights reserved.</p>
+        <p>Last updated: <time datetime="2026-11-06">6 November 2026</time></p>
+    </footer>
 </body>
 </html>
