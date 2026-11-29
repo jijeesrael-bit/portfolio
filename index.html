@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Jije Israel, Software engineering student and aspiring web developer in Addis Ababa.">
+  <meta name="description" content="Portfolio of Jije Israel, Software Engineering student and aspiring web developer in Addis Ababa.">
   <meta name="keywords" content="Jije Israel, portfolio, software engineering, web developer, HTML">
   <meta name="author" content="Jije Israel">
-  <title> Jije Israel </title>
+  <title>Jije Israel</title>
 </head>
 <body>
 <<<<<<< HEAD
@@ -27,135 +27,107 @@
 =======
   <header>
     <canvas id="logo" width="120" height="120">Jije Israel logo</canvas>
-    <script>
-    // 1. Logo Script
-    const canvas = document.getElementById('logo');
-    const ctx = canvas.getContext('2d');
+    <h1>Jije Israel.</h1>
+    <img src="image/profile.jpg" alt="Portrait of Jije Israel" title="Jije Israel" width="200" height="200">
+    <p>Software Engineering student and web developer for now.</p>
 
-    // Blue square background
-    ctx.fillStyle = '#1f5fa8';
-    ctx.fillRect(0, 0, 120, 120);
-
-    // White circle
-    ctx.beginPath();
-    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-    ctx.fillStyle = 'white';
-    ctx.fill();
-
-    // Initials in the middle
-    ctx.fillStyle = '#1f5fa8';
-    ctx.font = 'bold 36px Arial';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText('JI', 60, 62);
-
-    // 2. Skills Bar Chart Script (Your Turn)
-    const chartCanvas = document.getElementById('skillsChart');
-    const chartCtx = chartCanvas.getContext('2d');
-
-    // Draw background for chart area
-    chartCtx.fillStyle = '#f4f4f4';
-    chartCtx.fillRect(0, 0, 300, 150);
-
-    // Draw bars based on your skills (HTML: 80% = 96px, Python: 70% = 84px, C++: 75% = 90px)
-    // HTML Bar
-    chartCtx.fillStyle = '#1f5fa8';
-    chartCtx.fillRect(30, 130 - 96, 50, 96);
-    
-    // Python Bar
-    chartCtx.fillRect(110, 130 - 84, 50, 84);
-
-    // C++ Bar
-    chartCtx.fillRect(190, 130 - 90, 50, 90);
-</script>
-     <h1> Jije Israel. </h1>
-     <img scr="image/profile.jpg" alt="Portilate of Jije Israe " title="Jije Israe" width="200" heitht="200">
-     <p>Software Engineering student and web developer for now.</p>
     <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 
-<dialog id="hireDialog">
-    <h2>Available for internships</h2>
-    <p>I am available for internships and freelance web projects from June 2027.</p>
-    <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
-    <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
-     <nav>
-        <a herf="about">About me</a>
-        <a herf="skills">Skills</a>
-        <a herf="projects">Projects</a>
-        <a herf="education">Education</a>
-        <a herf="contact">Contacts</a>
-       <a herf="projects.html">All projects</a>
-     </nav>
-    </header>
+    <dialog id="hireDialog">
+      <h2>Available for internships</h2>
+      <p>I am available for internships and freelance web projects from June 2027.</p>
+      <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
+      <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+    </dialog>
+
+    <nav>
+      <a href="#about">About me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contacts</a>
+      <a href="projects.html">All projects</a>
+    </nav>
+  </header>
+
   <main>
-    
-     <selection id="about">
+    <section id="about">
       <h2>About Me</h2>
-     <p>I'm a 3<sup>rd</sup> year <strong>Software Engineering</strong> student. I <em>love coding</em> beacause <em>it makes our lifes more interesting and simple.</em> My goal is to <mark>become a full-stack developer.</mark></p>
-     <p>My favourite tag is &lt;main&gt;, because it tells the browser where the important content is &amp; helps screen readers.</p>
-       <h3>Hear my introduction</h3>
-       <audio controls>
-         <source scr="media/intro.mp3" type="audio/mpeg">
-         Your browser doesn't support the audio element.
-       </audio>
-     </selection>
+      <p>I'm a 3<sup>rd</sup> year <strong>Software Engineering</strong> student. I <em>love coding</em> because <em>it makes our lives more interesting and simple.</em> My goal is to <mark>become a full-stack developer.</mark></p>
+      <p>My favourite tag is &lt;main&gt;, because it tells the browser where the important content is &amp; helps screen readers.</p>
+
+      <h3>Hear my introduction</h3>
+      <audio controls>
+        <source src="media/intro.mp3" type="audio/mpeg">
+        Your browser doesn't support the audio element.
+      </audio>
+    </section>
+
     <aside>
+<<<<<<< HEAD
 >>>>>>> d1694d3ec2cbd372ad58a22c1917ea40049cad56
      <h2>What inspires me</h3>
       <h3>A talk i recommend</h3>
       <iframe width="560" height="315" scr="https://www.youtube.com/embed/4gYZLNcSpQw"
+=======
+      <h2>What inspires me</h2>
+      <h3>A talk I recommend</h3>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/4gYZLNcSpQw"
+>>>>>>> 17c8b3d30a39128ce2d7ca0bfe849a1e31c19c28
         title="YouTube video: Yes Coding is Hard BUT"
-        allowfullscreen> </iframe>
-        <blockquote>
-            "The best way to predict the future is to invent it." -Alan Kay
-        </blockquote>
-        <p>My instructor always says <q>practice beats theory</q>, so I code every day.</p>
-        <p>Book I'm reading:<cite>Clean Code</cite>by Robert C. Martine</p>
+        allowfullscreen></iframe>
+      <blockquote>
+        "The best way to predict the future is to invent it." - Alan Kay
+      </blockquote>
+      <p>My instructor always says <q>practice beats theory</q>, so I code every day.</p>
+      <p>Book I'm reading: <cite>Clean Code</cite> by Robert C. Martin</p>
     </aside>
-      <section id="skills">
-        <h2>Skills</h2>
-        
-         <h3>My first program</h3>
-         <p>the first thing i wrote in pyton was<code>print("Hello, World!")</code> </p>
-         <p>Later I wrote this loop:</p>
-         <pre><code>for i in range(3)
-            print("hello", i)
-         </code></pre>
-         <hr>
-         <h3>My first C++ program</h3>
-         <p>The simple c++ program i wrote:</p>
-         <pre><code>#include &lt;iostream&gt;
-            int main(){
-                std::cout &lt;&lt; "Hello, cpp World!"&lt;&lt; std::endl;
-                return 0;
-            }
-         </code></pre>
-         <hr>
-         <h2 id="skills">Skills</h2>
-<ul>
-    <li>Programming Languages
-        <ul type="square">
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <h3>My first program</h3>
+      <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.</p>
+      <p>Later I wrote this loop:</p>
+      <pre><code>for i in range(3):
+    print("hello", i)</code></pre>
+
+      <hr>
+
+      <h3>My first C++ program</h3>
+      <p>The simple C++ program I wrote:</p>
+      <pre><code>#include &lt;iostream&gt;
+int main() {
+    std::cout &lt;&lt; "Hello, cpp World!" &lt;&lt; std::endl;
+    return 0;
+}</code></pre>
+
+      <hr>
+
+      <ul>
+        <li>Programming Languages
+          <ul>
             <li>Python</li>
             <li>C++</li>
             <li>Java</li>
-        </ul>
-    </li>
-    <li>Web Development
-        <ul type="circle">
+          </ul>
+        </li>
+        <li>Web Development
+          <ul>
             <li>HTML</li>
             <li>CSS (learning)</li>
             <li>JavaScript (next)</li>
-        </ul>
-    </li>
-    <li>Soft Skills
-        <ul>
+          </ul>
+        </li>
+        <li>Soft Skills
+          <ul>
             <li>Teamwork</li>
             <li>Presenting</li>
-        </ul>
-    </li>
-</ul>
+          </ul>
+        </li>
+      </ul>
 
+<<<<<<< HEAD
   <h3>Skill Levels</h3>
 <p>
     <label for="lvl-html">HTML</label>
@@ -262,45 +234,129 @@
     <caption>Academic Record - BSc in Software Engineering</caption>
     <thead>
         <tr>
+=======
+      <h3>Skill Levels</h3>
+      <p>
+        <label for="lvl-html">HTML</label>
+        <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+      </p>
+      <p>
+        <label for="lvl-python">Python</label>
+        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+      </p>
+      <p>
+        <label for="lvl-js">JavaScript</label>
+        <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+      </p>
+      <p>
+        <label for="lvl-cpp">C++</label>
+        <meter id="lvl-cpp" value="0.75" min="0" max="1" low="0.3" high="0.7" optimum="1">75%</meter>
+      </p>
+
+      <canvas id="skillsChart" width="300" height="150">Skills bar chart</canvas>
+
+      <h3>My learning Roadmap</h3>
+      <ol>
+        <li>HTML structure and content</li>
+        <li>CSS layouts and design</li>
+        <li>PHP and database</li>
+        <li>Deploy my portfolio online</li>
+      </ol>
+
+      <h3>Tools I Use</h3>
+      <dl>
+        <dt>VS Code</dt>
+        <dd>The code editor I use for every lab.</dd>
+        <dt>Chrome DevTools</dt>
+        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+        <dt>Git and GitHub</dt>
+        <dd>Saves versions of my code and shares my projects online.</dd>
+      </dl>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>Simple Calculator</h3>
+        <img src="image/calculator.png.jpg" alt="Screenshot of calculator showing 12 + 30 = 42" width="400" height="250">
+        <p>A calculator that adds, subtracts, multiplies, and divides.</p>
+      </article>
+      <article>
+        <h3>Library Management System</h3>
+        <img src="image/librery.png.jpg" alt="System of library management" width="400" height="250">
+        <p>A web app which manages book borrowing and returns.</p>
+      </article>
+      <article>
+        <h3>Hospital Management System</h3>
+        <img src="image/hospital.png.jpg" alt="Screenshot of patient adding in the system" width="400" height="250">
+        <p>It's an app which manages patient records and their appointments.</p>
+      </article>
+      <p><a href="projects.html">See all my projects</a></p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>
+        <abbr title="HyperText Markup Language">HTML</abbr>,
+        <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>,
+        <abbr title="Curriculum Vitae">CV</abbr>
+      </p>
+      <h3>BSc in Software Engineering</h3>
+      <p>Addis Ababa Science and Technology University, <time datetime="2023-09">September 2023</time> - present</p>
+      <p>
+        <label for="degree">Degree progress:</label>
+        <progress id="degree" value="40" max="100">40%</progress> 40%
+      </p>
+
+      <table>
+        <caption>Academic Record - BSc in Software Engineering</caption>
+        <thead>
+          <tr>
+>>>>>>> 17c8b3d30a39128ce2d7ca0bfe849a1e31c19c28
             <th>Year</th>
             <th>Semester</th>
             <th>Course</th>
             <th>Credit Hours</th>
             <th>Grade</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
             <th rowspan="4">Year 1</th>
             <td rowspan="2">Semester I</td>
             <td>Logic</td>
             <td>3</td>
             <td>A-</td>
-        </tr>
-        <tr>
-            <!-- Year and Semester are already covered -->
-            <td>Antropology</td>
+          </tr>
+          <tr>
+            <td>Anthropology</td>
             <td>4</td>
             <td>A</td>
-        </tr>
-        <tr>
-            <!-- Year is still covered -->
+          </tr>
+          <tr>
             <td rowspan="2">Semester II</td>
             <td>Applied 1</td>
             <td>5</td>
             <td>A</td>
-        </tr>
-        <tr>
+          </tr>
+          <tr>
             <td>Physics</td>
             <td>3</td>
             <td>B</td>
+<<<<<<< HEAD
         </tr>
         <tr>
             <th rowspan="4">Year 2</th>
+=======
+          </tr>
+          <tr>
+            <th rowspan="2">Year 2</th>
+>>>>>>> 17c8b3d30a39128ce2d7ca0bfe849a1e31c19c28
             <td rowspan="2">Semester I</td>
-            <td>Discret mathematics</td>
+            <td>Discrete Mathematics</td>
             <td>5</td>
             <td>A-</td>
+<<<<<<< HEAD
         </tr>
         <tr>
             <td>Fundamental of programing 1</td>
@@ -322,9 +378,21 @@
     </tbody>
     <tfoot>
         <tr>
+=======
+          </tr>
+          <tr>
+            <td>Fundamentals of Programming</td>
+            <td>5</td>
+            <td>A</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+>>>>>>> 17c8b3d30a39128ce2d7ca0bfe849a1e31c19c28
             <th colspan="3">Total credit hours</th>
             <th>34</th>
             <th></th>
+<<<<<<< HEAD
         </tr>
     </tfoot>
 </table>
@@ -345,177 +413,171 @@
 <p>GitHub: <a href="https://github.com/jijeesrael-bit">github.com/jijeesrael-bit</a></p>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/jije">linkedin.com/in/jije</a></p>
 <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
+=======
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+      <p>Email: <a href="mailto:jije.israel@gmail.com">jije.israel@gmail.com</a></p>
+      <p>Phone: <a href="tel:+251913272507">+251&nbsp;91&nbsp;327&nbsp;25&nbsp;07</a></p>
+      <p>GitHub: <a href="https://github.com/jijeesrael-bit">github.com/jijeesrael-bit</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/jije">linkedin.com/in/jije</a></p>
+      <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
+
+>>>>>>> 17c8b3d30a39128ce2d7ca0bfe849a1e31c19c28
       <h3>Connect with me</h3>
       <svg width="600" height="200">
-   <a herf="https://github.com/jijeisrael" target="_blank">
+        <a href="https://github.com/jijeisrael" target="_blank" rel="noopener noreferrer">
           <rect x="20" y="40" width="160" height="120" fill="#24292e" rx="8" />
           <text x="100" y="105" fill="white" font-size="18" font-weight="bold" text-anchor="middle">GitHub</text>
-   </a>
-<a href="https://linkedin.com/in/jijeisrael" target="_blank">
-    <circle cx="300" cy="100" r="60" fill="#0077b5" />
-    <text x="300" y="105" fill="white" font-size="18" font-weight="bold" text-anchor="middle">LinkedIn</text>
-</a>
-<a href="mailto:jije.israel@example.com">
-    <rect x="420" y="40" width="160" height="120" fill="#cc3333" rx="8" />
-    <text x="500" y="105" fill="white" font-size="18" font-weight="bold" text-anchor="middle">Email</text>
-</a>
-      <h3>Where i study</h3>
+        </a>
+        <a href="https://linkedin.com/in/jijeisrael" target="_blank" rel="noopener noreferrer">
+          <circle cx="300" cy="100" r="60" fill="#0077b5" />
+          <text x="300" y="105" fill="white" font-size="18" font-weight="bold" text-anchor="middle">LinkedIn</text>
+        </a>
+        <a href="mailto:jije.israel@example.com">
+          <rect x="420" y="40" width="160" height="120" fill="#cc3333" rx="8" />
+          <text x="500" y="105" fill="white" font-size="18" font-weight="bold" text-anchor="middle">Email</text>
+        </a>
+      </svg>
+
+      <h3>Where I study</h3>
       <iframe src="https://maps.apple.com/place?address=Akaki-Kalit,%20Ethiopia&coordinate=8.884277,38.810167&name=AASTU&place-id=IADA1207A7E7EC786&map=explore"
-        width="600" height="300" 
-        title="Map of my university campus"> </iframe>
-      <h3 id="contact"> Send me a message</h3>
+        width="600" height="300"
+        title="Map of my university campus"></iframe>
+
+      <h3>Send me a message</h3>
       <form action="thank-you.html" method="post" enctype="multipart/form-data">
         <fieldset>
           <legend>Your details</legend>
-          <lable for="fullname">Full name:</lable>
+          <label for="fullname">Full name:</label>
           <input type="text" id="fullname" name="fullname" required>
-      <label for="email">Email:</label>
-    <input type="email" id="email" name="email" required>
-</fieldset>
+          <br><br>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </fieldset>
 
-<fieldset>
-    <legend>Project Details</legend>
-    <label for="phone">Phone (optional):</label>
-    <input type="text" id="phone" name="phone" pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07">
-    <br><br>
-  
-    <label for="budget">Your budget (ETB):</label>
-    <input type="number" id="budget" name="budget" min="1000" step="500">
-    <br><br>
+        <fieldset>
+          <legend>Project Details</legend>
+          <label for="phone">Phone (optional):</label>
+          <input type="text" id="phone" name="phone" pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07">
+          <br><br>
 
-    <p>Preferred contact method:</p>
-    <input type="radio" id="by-email" name="contact-method" value="email" checked>
-    <label for="by-email">Email</label>
-    <input type="radio" id="by-phone" name="contact-method" value="phone">
-    <label for="by-phone">Phone</label>
-    <br><br>
+          <label for="budget">Your budget (ETB):</label>
+          <input type="number" id="budget" name="budget" min="1000" step="500">
+          <br><br>
 
-    <label for="meeting">Preferred meeting date:</label>
-    <input type="date" id="meeting" name="meeting" min="2026-11-01">
-    <br><br>
+          <p>Preferred contact method:</p>
+          <input type="radio" id="by-email" name="contact-method" value="email" checked>
+          <label for="by-email">Email</label>
+          <input type="radio" id="by-phone" name="contact-method" value="phone">
+          <label for="by-phone">Phone</label>
+          <br><br>
 
-    <label for="weeks">Project length (weeks):</label>
-    <input type="number" id="weeks" name="weeks" min="1" max="52" step="1">
-    <br><br>
+          <label for="meeting">Preferred meeting date:</label>
+          <input type="date" id="meeting" name="meeting" min="2026-11-01">
+          <br><br>
 
-    <label for="brief">Attach a project brief:</label>
-    <input type="file" id="brief" name="brief">
-    <br><br>
+          <label for="weeks">Project length (weeks):</label>
+          <input type="number" id="weeks" name="weeks" min="1" max="52" step="1">
+          <br><br>
 
-    <label for="colour">Preferred website colour:</label>
-    <input type="color" id="colour" name="colour" value="#1f5fa8">
-    <br><br>
+          <label for="brief">Attach a project brief:</label>
+          <input type="file" id="brief" name="brief">
+          <br><br>
 
-    <label for="rating">How much do you like my portfolio? (1-10)</label>
-    <input type="range" id="rating" name="rating" min="1" max="10" value="7">
-</fieldset>
+          <label for="colour">Preferred website colour:</label>
+          <input type="color" id="colour" name="colour" value="#1f5fa8">
+          <br><br>
 
-<fieldset>
-    <legend>Your Message</legend>
-    <label for="reason">Reason for contacting me:</label>
-    <select id="reason" name="reason" required>
-        <optgroup label="Work">
-            <option value="internship">Internship offer</option>
-            <option value="freelance">Freelance project</option>
-            <option value="job">Full-time job</option>
-        </optgroup>
-        <optgroup label="Study">
-            <option value="group-project">Group project</option>
-            <option value="tutoring">Tutoring</option>
-        </optgroup>
-        <option value="other">Other</option>
-    </select>
-    <br><br>
+          <label for="rating">How much do you like my portfolio? (1-10)</label>
+          <input type="range" id="rating" name="rating" min="1" max="10" value="7">
+        </fieldset>
 
-    <label for="message">Message:</label><br>
-    <textarea id="message" name="message" rows="4" cols="50" placeholder="Type your message here..." required></textarea>
-    <br><br>
-
-    <input type="checkbox" id="copy" name="copy" value="yes">
-    <label for="copy">Send me a copy of this message</label>
-    <br><br>
-
-    <button type="submit">Send Message</button>
-    <button type="reset">Clear</button>
-</fieldset>
-    
-    <h3 id="contact">Send me a message</h3>
-<form action="thank-you.html" method="get">
-    <fieldset>
-        <legend>Your Details</legend>
-        <label for="fullname">Full name:</label>
-        <input type="text" id="fullname" name="fullname">
-        <br><br>
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email">
-    </fieldset>
-<fieldset>
-        <legend>Project Details</legend>
-        <label for="phone">Phone (optional):</label>
-        <input type="text" id="phone" name="phone" pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07">
-        <br><br>
-         <p>Preferred contact method:</p>
-        <input type="radio" id="by-email" name="contact-method" value="email" checked>
-        <label for="by-email">Email</label>
-        <input type="radio" id="by-phone" name="contact-method" value="phone">
-        <label for="by-phone">Phone</label>
-        <br><br>
-
-        <label for="meeting">Preferred meeting date:</label>
-        <input type="date" id="meeting" name="meeting" min="2026-11-01">
-        <br><br>
-
-        <label for="weeks">Project length (weeks):</label>
-        <input type="number" id="weeks" name="weeks" min="1" max="52" step="1">
-        <br><br>
-
-        <label for="brief">Attach a project brief:</label>
-        <input type="file" id="brief" name="brief">
-        <br><br>
-  <label for="brief">Attach a project brief:</label>
-        <input type="file" id="brief" name="brief">
-        <br><br>
-
-        <label for="colour">Preferred website colour:</label>
-        <input type="color" id="colour" name="colour" value="#1f5fa8">
-        <br><br>
-
-        <label for="rating">How much do you like my portfolio? (1-10)</label>
-        <input type="range" id="rating" name="rating" min="1" max="10" value="7">
-    </fieldset>
-    <fieldset>
-        <legend>Your Message</legend>
-        <label for="reason">Reason for contacting me:</label>
-        <select id="reason" name="reason">
+        <fieldset>
+          <legend>Your Message</legend>
+          <label for="reason">Reason for contacting me:</label>
+          <select id="reason" name="reason" required>
             <optgroup label="Work">
-                <option value="internship">Internship offer</option>
-                <option value="freelance">Freelance project</option>
-                <option value="job">Full-time job</option>
+              <option value="internship">Internship offer</option>
+              <option value="freelance">Freelance project</option>
+              <option value="job">Full-time job</option>
             </optgroup>
             <optgroup label="Study">
-                <option value="group-project">Group project</option>
-                <option value="tutoring">Tutoring</option>
+              <option value="group-project">Group project</option>
+              <option value="tutoring">Tutoring</option>
             </optgroup>
             <option value="other">Other</option>
-        </select>
-        <br><br>
+          </select>
+          <br><br>
 
-        <label for="message">Message:</label><br>
-        <textarea id="message" name="message" rows="6" cols="40" placeholder="Type your message here..."></textarea>
-        <br><br>
-      <input type="checkbox" id="copy" name="copy" value="yes">
-      <lable for="copy">Send me a copy of this message.</lable>
-      <br><br>
-        <button type="submit">Send Message</button>
-        <button type="reset">Clear</button>
-    </fieldset>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="50" placeholder="Type your message here..." required></textarea>
+          <br><br>
 
-</form>
+          <input type="checkbox" id="copy" name="copy" value="yes">
+          <label for="copy">Send me a copy of this message</label>
+          <br><br>
+
+          <button type="submit">Send Message</button>
+          <button type="reset">Clear</button>
+        </fieldset>
+      </form>
+    </section>
   </main>
+
   <footer>
     <p>&copy; 2026 Jije Israel. All rights reserved.</p>
     <p>Last updated: <time datetime="2026-11-06">6 November 2026</time></p>
   </footer>
-    </body>
-     </html>
-     
+
+  <script>
+    // 1. Logo Script
+    const logoCanvas = document.getElementById('logo');
+    if (logoCanvas) {
+      const ctx = logoCanvas.getContext('2d');
+      ctx.fillStyle = '#1f5fa8';
+      ctx.fillRect(0, 0, 120, 120);
+
+      ctx.beginPath();
+      ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+      ctx.fillStyle = 'white';
+      ctx.fill();
+
+      ctx.fillStyle = '#1f5fa8';
+      ctx.font = 'bold 36px Arial';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('JI', 60, 62);
+    }
+
+    // 2. Skills Bar Chart Script
+    const chartCanvas = document.getElementById('skillsChart');
+    if (chartCanvas) {
+      const chartCtx = chartCanvas.getContext('2d');
+      chartCtx.fillStyle = '#ffffff';
+      chartCtx.fillRect(0, 0, 300, 150);
+
+      const bars = [
+        { label: 'HTML', height: 96, x: 30 },
+        { label: 'Python', height: 84, x: 100 },
+        { label: 'C++', height: 90, x: 170 }
+      ];
+
+      chartCtx.font = '12px Arial';
+      chartCtx.textAlign = 'center';
+
+      bars.forEach((bar) => {
+        chartCtx.fillStyle = '#1f5fa8';
+        chartCtx.fillRect(bar.x, 130 - bar.height, 40, bar.height);
+        chartCtx.fillStyle = '#000000';
+        chartCtx.fillText(bar.label, bar.x + 20, 142);
+      });
+    }
+  </script>
+</body>
+</html>
